@@ -1,0 +1,83 @@
+.sidebar {
+	/* ensure the sidebar fills the viewport so bottom sections keep the background */
+	min-height: calc(100vh - 80px);
+	background: #4a4f55;
+	color: #fff;
+	box-sizing: border-box;
+	padding: 1rem 0.75rem;
+}
+
+.sidebar-inner {
+	/* inner wrapper: remove fixed height so background is provided by .sidebar */
+	width: 100%;
+}
+
+.sidebar .section {
+	margin-bottom: 1rem;
+}
+
+.sidebar h3 {
+	margin: 0 0 0.5rem 0;
+	font-size: 0.5rem;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #fff;
+}
+
+.sidebar hr {
+	border: none;
+	height: 2px;
+	background: rgba(255,255,255,0.2);
+	margin: 0 0 0.5rem 0;
+}
+
+.sidebar ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.nav-item {
+	margin: 0.4rem 0;
+}
+
+.nav-item a {
+	display: flex;
+	align-items: center;
+	gap: 0.2rem;
+	color: #fff;
+	text-decoration: none;
+	padding: 0.1rem 0.2rem;
+	border-radius: 2px;
+	transition: background 0.15s ease;
+}
+
+.nav-item .icon {
+	font-size: 0.75rem;
+	width: 28px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.nav-item .label {
+	font-size: 1rem;
+}
+
+.nav-item a:hover {
+	background: rgba(255,255,255,0.06);
+}
+
+.nav-item.active a {
+	background: #0b73e6;
+	color: #fff;
+}
+
+.nav-item.active .icon {
+	font-weight: 700;
+}
+
+
+:host ::ng-deep .mat-sidenav, .mat-drawer {
+    border-radius: 0;
+}

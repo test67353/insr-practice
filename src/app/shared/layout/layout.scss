@@ -1,0 +1,12 @@
+.layout-container{
+    height: calc(100vh - 80px);
+    display: flex;
+}
+
+.sidenav{
+   width:15%;
+}
+
+.content{
+    width:85%;
+}
