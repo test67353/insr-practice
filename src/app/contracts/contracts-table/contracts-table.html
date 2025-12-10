@@ -1,0 +1,30 @@
+<div class="contracts-container">
+  <h1 class="page-title">Contracts</h1>
+
+  <table class="contracts-table">
+    <thead>
+      <tr>
+        <th>Policynumber</th>
+        <th>Status</th>
+        <th>Insurance Start On</th>
+        <th>Customer</th>
+        <th>Phone</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+    <tbody *ngIf="!isLoading">
+        <h1>is loading false</h1>
+         @for (contract of contractLists; track $index) {
+      <tr>
+        <td>{{ contract.policyNumber }}</td>
+        <td>{{ contract.status }}</td>
+        <td>{{ contract.insuranceStartOn }}</td>
+        <td>{{ contract.customer }}</td>
+        <td>{{ contract.phone }}</td>
+        <td>{{ contract.email }}</td>
+      </tr>
+      } 
+      <!-- Data rows will be populated here -->
+    </tbody>
+  </table>
+</div>
