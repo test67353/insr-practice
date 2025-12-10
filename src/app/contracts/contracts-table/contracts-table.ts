@@ -56,7 +56,7 @@ export class ContractsTable implements OnInit {
         console.log('combinedData:', combinedData);
 
         // this.isLoading = false;
-        console.log('isLoading2:', this.isLoading);
+        console.log('isLoading:', this.isLoading);
         console.log('data2:', this.contractLists);
       },
     });
